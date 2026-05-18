@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Examen_App_1.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,30"
+            Spacing="15">
+
+            <Label Text="Gestión de Licencias"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" 
+                   Margin="0,0,0,20"/>
+
+            <Label Text="Id"></Label>
+            <Entry x:Name="txtId" Placeholder="Ingrese el Id de la licencia" Keyboard="Numeric" />
+
+            <Label Text="Puntos"></Label>
+            <Entry x:Name="txtPuntos" Placeholder="Ingrese los puntos (Ej: 30)" Keyboard="Numeric" />
+
+            <Label Text="Nombre del Conductor"></Label>
+            <Entry x:Name="txtNombre" Placeholder="Ingrese el nombre completo" />
+
+            <Label Text="Tipo de Licencia"></Label>
+            <Entry x:Name="txtTipo" Placeholder="Ingrese el tipo (Ej: Tipo B)" />
+
+            <Label Text="Fecha de Caducidad"></Label>
+            <DatePicker x:Name="pickerFecha" />
+
+            <Label Text="¿Licencia Activa?"></Label>
+            <Switch x:Name="switchActiva" IsToggled="True" HorizontalOptions="Start" />
+
+            <Button x:Name="cmdCrear" Text="Crear" Clicked="cmdCrear_Clicked" Margin="0,15,0,0"></Button>
+            <Button x:Name="cmdLeer" Text="Leer por ID" Clicked="cmdLeer_Clicked"></Button>
+            <Button x:Name="cmdActualizar" Text="Actualizar" Clicked="cmdActualizar_Clicked"></Button>
+            <Button x:Name="cmdBorrar" Text="Borrar" Clicked="cmdBorrar_Clicked"></Button>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
